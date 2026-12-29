@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use Ignis, please cite its paper.
+title: EdgeSimPy.Algorithms.Own
+type: software
+authors:
+  - given-names: Ariel
+    family-names: Menezes
+repository-code: https://github.com/ArielMAJ/EdgeSimPy.Algorithms.Own
+preferred-citation:
+  type: article
+  title: >-
+    IGNIS: A Multi-Agent Orchestration Strategy for Latency-Sensitive Smart
+    City Applications
+  authors:
+    - given-names: Tauane
+      family-names: Sales
+    - given-names: Ariel
+      family-names: Menezes
+    - given-names: Larissa
+      family-names: Moreira
+    - given-names: Rodrigo
+      family-names: Moreira
+    - given-names: Maycon
+      family-names: Peixoto

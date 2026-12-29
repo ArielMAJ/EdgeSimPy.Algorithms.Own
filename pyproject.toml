@@ -1,0 +1,18 @@
+[project]
+name = "edgesimpy-algorithms-own"
+version = "1.0.0"
+description = "Placement algorithms for EdgeSimPy, written from scratch."
+authors = [{ name = "Ariel Menezes" }]
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# The code of the paper stays as it was written
+"algorithms/ignis_instant.py" = ["E501"]
+"algorithms/ignis_next.py" = ["E501", "B905"]
+# Long lines are easier to read in the cities and in the tables of the lab
+"lab/*" = ["E501", "B905"]
+"tests/test_ignis_next.py" = ["E501"]
